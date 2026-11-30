@@ -1,3 +1,6 @@
 /data/raw/150m_Map_Data_A_to_G.csv
 /data/features/clustering_features.parquet
 /data/integrated/india_integrated.parquet
+/data/cache/
+/data/srtm/
+/data/worldcover/

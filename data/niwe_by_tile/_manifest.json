@@ -1,0 +1,2005 @@
+{
+ "total_rows": 19475568,
+ "tiles": {
+  "N06E093": {
+   "south": 6,
+   "west": 93,
+   "points": 11884
+  },
+  "N06E094": {
+   "south": 6,
+   "west": 94,
+   "points": 2098
+  },
+  "N07E077": {
+   "south": 7,
+   "west": 77,
+   "points": 620
+  },
+  "N07E093": {
+   "south": 7,
+   "west": 93,
+   "points": 35061
+  },
+  "N07E094": {
+   "south": 7,
+   "west": 94,
+   "points": 2016
+  },
+  "N08E072": {
+   "south": 8,
+   "west": 72,
+   "points": 933
+  },
+  "N08E073": {
+   "south": 8,
+   "west": 73,
+   "points": 2608
+  },
+  "N08E076": {
+   "south": 8,
+   "west": 76,
+   "points": 18049
+  },
+  "N08E077": {
+   "south": 8,
+   "west": 77,
+   "points": 58809
+  },
+  "N08E078": {
+   "south": 8,
+   "west": 78,
+   "points": 13716
+  },
+  "N08E092": {
+   "south": 8,
+   "west": 92,
+   "points": 9637
+  },
+  "N08E093": {
+   "south": 8,
+   "west": 93,
+   "points": 33430
+  },
+  "N09E072": {
+   "south": 9,
+   "west": 72,
+   "points": 380
+  },
+  "N09E073": {
+   "south": 9,
+   "west": 73,
+   "points": 382
+  },
+  "N09E076": {
+   "south": 9,
+   "west": 76,
+   "points": 50034
+  },
+  "N09E077": {
+   "south": 9,
+   "west": 77,
+   "points": 62500
+  },
+  "N09E078": {
+   "south": 9,
+   "west": 78,
+   "points": 61357
+  },
+  "N09E079": {
+   "south": 9,
+   "west": 79,
+   "points": 18178
+  },
+  "N09E092": {
+   "south": 9,
+   "west": 92,
+   "points": 12103
+  },
+  "N10E072": {
+   "south": 10,
+   "west": 72,
+   "points": 9811
+  },
+  "N10E073": {
+   "south": 10,
+   "west": 73,
+   "points": 6046
+  },
+  "N10E075": {
+   "south": 10,
+   "west": 75,
+   "points": 7362
+  },
+  "N10E076": {
+   "south": 10,
+   "west": 76,
+   "points": 61931
+  },
+  "N10E077": {
+   "south": 10,
+   "west": 77,
+   "points": 62500
+  },
+  "N10E078": {
+   "south": 10,
+   "west": 78,
+   "points": 62500
+  },
+  "N10E079": {
+   "south": 10,
+   "west": 79,
+   "points": 55357
+  },
+  "N10E092": {
+   "south": 10,
+   "west": 92,
+   "points": 25929
+  },
+  "N11E072": {
+   "south": 11,
+   "west": 72,
+   "points": 11191
+  },
+  "N11E075": {
+   "south": 11,
+   "west": 75,
+   "points": 36161
+  },
+  "N11E076": {
+   "south": 11,
+   "west": 76,
+   "points": 62500
+  },
+  "N11E077": {
+   "south": 11,
+   "west": 77,
+   "points": 62500
+  },
+  "N11E078": {
+   "south": 11,
+   "west": 78,
+   "points": 62500
+  },
+  "N11E079": {
+   "south": 11,
+   "west": 79,
+   "points": 60651
+  },
+  "N11E092": {
+   "south": 11,
+   "west": 92,
+   "points": 48121
+  },
+  "N11E093": {
+   "south": 11,
+   "west": 93,
+   "points": 4836
+  },
+  "N12E074": {
+   "south": 12,
+   "west": 74,
+   "points": 10518
+  },
+  "N12E075": {
+   "south": 12,
+   "west": 75,
+   "points": 62454
+  },
+  "N12E076": {
+   "south": 12,
+   "west": 76,
+   "points": 62500
+  },
+  "N12E077": {
+   "south": 12,
+   "west": 77,
+   "points": 62500
+  },
+  "N12E078": {
+   "south": 12,
+   "west": 78,
+   "points": 62500
+  },
+  "N12E079": {
+   "south": 12,
+   "west": 79,
+   "points": 62500
+  },
+  "N12E080": {
+   "south": 12,
+   "west": 80,
+   "points": 16417
+  },
+  "N12E092": {
+   "south": 12,
+   "west": 92,
+   "points": 35852
+  },
+  "N12E093": {
+   "south": 12,
+   "west": 93,
+   "points": 26338
+  },
+  "N13E074": {
+   "south": 13,
+   "west": 74,
+   "points": 29993
+  },
+  "N13E075": {
+   "south": 13,
+   "west": 75,
+   "points": 62500
+  },
+  "N13E076": {
+   "south": 13,
+   "west": 76,
+   "points": 62500
+  },
+  "N13E077": {
+   "south": 13,
+   "west": 77,
+   "points": 62500
+  },
+  "N13E078": {
+   "south": 13,
+   "west": 78,
+   "points": 62500
+  },
+  "N13E079": {
+   "south": 13,
+   "west": 79,
+   "points": 62500
+  },
+  "N13E080": {
+   "south": 13,
+   "west": 80,
+   "points": 25967
+  },
+  "N13E092": {
+   "south": 13,
+   "west": 92,
+   "points": 20874
+  },
+  "N13E093": {
+   "south": 13,
+   "west": 93,
+   "points": 15474
+  },
+  "N13E094": {
+   "south": 13,
+   "west": 94,
+   "points": 7540
+  },
+  "N14E073": {
+   "south": 14,
+   "west": 73,
+   "points": 538
+  },
+  "N14E074": {
+   "south": 14,
+   "west": 74,
+   "points": 52821
+  },
+  "N14E075": {
+   "south": 14,
+   "west": 75,
+   "points": 62500
+  },
+  "N14E076": {
+   "south": 14,
+   "west": 76,
+   "points": 62500
+  },
+  "N14E077": {
+   "south": 14,
+   "west": 77,
+   "points": 62500
+  },
+  "N14E078": {
+   "south": 14,
+   "west": 78,
+   "points": 62500
+  },
+  "N14E079": {
+   "south": 14,
+   "west": 79,
+   "points": 62500
+  },
+  "N14E080": {
+   "south": 14,
+   "west": 80,
+   "points": 17558
+  },
+  "N14E093": {
+   "south": 14,
+   "west": 93,
+   "points": 18789
+  },
+  "N15E073": {
+   "south": 15,
+   "west": 73,
+   "points": 20120
+  },
+  "N15E074": {
+   "south": 15,
+   "west": 74,
+   "points": 62500
+  },
+  "N15E075": {
+   "south": 15,
+   "west": 75,
+   "points": 62500
+  },
+  "N15E076": {
+   "south": 15,
+   "west": 76,
+   "points": 62500
+  },
+  "N15E077": {
+   "south": 15,
+   "west": 77,
+   "points": 62500
+  },
+  "N15E078": {
+   "south": 15,
+   "west": 78,
+   "points": 62500
+  },
+  "N15E079": {
+   "south": 15,
+   "west": 79,
+   "points": 62500
+  },
+  "N15E080": {
+   "south": 15,
+   "west": 80,
+   "points": 33687
+  },
+  "N15E081": {
+   "south": 15,
+   "west": 81,
+   "points": 4387
+  },
+  "N16E073": {
+   "south": 16,
+   "west": 73,
+   "points": 48262
+  },
+  "N16E074": {
+   "south": 16,
+   "west": 74,
+   "points": 62500
+  },
+  "N16E075": {
+   "south": 16,
+   "west": 75,
+   "points": 62500
+  },
+  "N16E076": {
+   "south": 16,
+   "west": 76,
+   "points": 62500
+  },
+  "N16E077": {
+   "south": 16,
+   "west": 77,
+   "points": 62500
+  },
+  "N16E078": {
+   "south": 16,
+   "west": 78,
+   "points": 62500
+  },
+  "N16E079": {
+   "south": 16,
+   "west": 79,
+   "points": 62500
+  },
+  "N16E080": {
+   "south": 16,
+   "west": 80,
+   "points": 62500
+  },
+  "N16E081": {
+   "south": 16,
+   "west": 81,
+   "points": 53764
+  },
+  "N16E082": {
+   "south": 16,
+   "west": 82,
+   "points": 18375
+  },
+  "N17E072": {
+   "south": 17,
+   "west": 72,
+   "points": 1140
+  },
+  "N17E073": {
+   "south": 17,
+   "west": 73,
+   "points": 59494
+  },
+  "N17E074": {
+   "south": 17,
+   "west": 74,
+   "points": 62500
+  },
+  "N17E075": {
+   "south": 17,
+   "west": 75,
+   "points": 62500
+  },
+  "N17E076": {
+   "south": 17,
+   "west": 76,
+   "points": 62500
+  },
+  "N17E077": {
+   "south": 17,
+   "west": 77,
+   "points": 62500
+  },
+  "N17E078": {
+   "south": 17,
+   "west": 78,
+   "points": 62500
+  },
+  "N17E079": {
+   "south": 17,
+   "west": 79,
+   "points": 62500
+  },
+  "N17E080": {
+   "south": 17,
+   "west": 80,
+   "points": 62500
+  },
+  "N17E081": {
+   "south": 17,
+   "west": 81,
+   "points": 62500
+  },
+  "N17E082": {
+   "south": 17,
+   "west": 82,
+   "points": 56207
+  },
+  "N17E083": {
+   "south": 17,
+   "west": 83,
+   "points": 18625
+  },
+  "N18E072": {
+   "south": 18,
+   "west": 72,
+   "points": 14305
+  },
+  "N18E073": {
+   "south": 18,
+   "west": 73,
+   "points": 62500
+  },
+  "N18E074": {
+   "south": 18,
+   "west": 74,
+   "points": 62500
+  },
+  "N18E075": {
+   "south": 18,
+   "west": 75,
+   "points": 62500
+  },
+  "N18E076": {
+   "south": 18,
+   "west": 76,
+   "points": 62500
+  },
+  "N18E077": {
+   "south": 18,
+   "west": 77,
+   "points": 62500
+  },
+  "N18E078": {
+   "south": 18,
+   "west": 78,
+   "points": 62500
+  },
+  "N18E079": {
+   "south": 18,
+   "west": 79,
+   "points": 62500
+  },
+  "N18E080": {
+   "south": 18,
+   "west": 80,
+   "points": 62500
+  },
+  "N18E081": {
+   "south": 18,
+   "west": 81,
+   "points": 62500
+  },
+  "N18E082": {
+   "south": 18,
+   "west": 82,
+   "points": 62500
+  },
+  "N18E083": {
+   "south": 18,
+   "west": 83,
+   "points": 61933
+  },
+  "N18E084": {
+   "south": 18,
+   "west": 84,
+   "points": 28367
+  },
+  "N19E072": {
+   "south": 19,
+   "west": 72,
+   "points": 24490
+  },
+  "N19E073": {
+   "south": 19,
+   "west": 73,
+   "points": 62500
+  },
+  "N19E074": {
+   "south": 19,
+   "west": 74,
+   "points": 62500
+  },
+  "N19E075": {
+   "south": 19,
+   "west": 75,
+   "points": 62500
+  },
+  "N19E076": {
+   "south": 19,
+   "west": 76,
+   "points": 62500
+  },
+  "N19E077": {
+   "south": 19,
+   "west": 77,
+   "points": 62500
+  },
+  "N19E078": {
+   "south": 19,
+   "west": 78,
+   "points": 62500
+  },
+  "N19E079": {
+   "south": 19,
+   "west": 79,
+   "points": 62500
+  },
+  "N19E080": {
+   "south": 19,
+   "west": 80,
+   "points": 62500
+  },
+  "N19E081": {
+   "south": 19,
+   "west": 81,
+   "points": 62500
+  },
+  "N19E082": {
+   "south": 19,
+   "west": 82,
+   "points": 62500
+  },
+  "N19E083": {
+   "south": 19,
+   "west": 83,
+   "points": 62500
+  },
+  "N19E084": {
+   "south": 19,
+   "west": 84,
+   "points": 61750
+  },
+  "N19E085": {
+   "south": 19,
+   "west": 85,
+   "points": 32042
+  },
+  "N19E086": {
+   "south": 19,
+   "west": 86,
+   "points": 7005
+  },
+  "N20E070": {
+   "south": 20,
+   "west": 70,
+   "points": 17010
+  },
+  "N20E071": {
+   "south": 20,
+   "west": 71,
+   "points": 13980
+  },
+  "N20E072": {
+   "south": 20,
+   "west": 72,
+   "points": 21013
+  },
+  "N20E073": {
+   "south": 20,
+   "west": 73,
+   "points": 62500
+  },
+  "N20E074": {
+   "south": 20,
+   "west": 74,
+   "points": 62500
+  },
+  "N20E075": {
+   "south": 20,
+   "west": 75,
+   "points": 62500
+  },
+  "N20E076": {
+   "south": 20,
+   "west": 76,
+   "points": 62500
+  },
+  "N20E077": {
+   "south": 20,
+   "west": 77,
+   "points": 62500
+  },
+  "N20E078": {
+   "south": 20,
+   "west": 78,
+   "points": 62500
+  },
+  "N20E079": {
+   "south": 20,
+   "west": 79,
+   "points": 62500
+  },
+  "N20E080": {
+   "south": 20,
+   "west": 80,
+   "points": 62500
+  },
+  "N20E081": {
+   "south": 20,
+   "west": 81,
+   "points": 62500
+  },
+  "N20E082": {
+   "south": 20,
+   "west": 82,
+   "points": 62500
+  },
+  "N20E083": {
+   "south": 20,
+   "west": 83,
+   "points": 62500
+  },
+  "N20E084": {
+   "south": 20,
+   "west": 84,
+   "points": 62500
+  },
+  "N20E085": {
+   "south": 20,
+   "west": 85,
+   "points": 62500
+  },
+  "N20E086": {
+   "south": 20,
+   "west": 86,
+   "points": 56542
+  },
+  "N20E087": {
+   "south": 20,
+   "west": 87,
+   "points": 3708
+  },
+  "N21E069": {
+   "south": 21,
+   "west": 69,
+   "points": 29919
+  },
+  "N21E070": {
+   "south": 21,
+   "west": 70,
+   "points": 62480
+  },
+  "N21E071": {
+   "south": 21,
+   "west": 71,
+   "points": 62500
+  },
+  "N21E072": {
+   "south": 21,
+   "west": 72,
+   "points": 55031
+  },
+  "N21E073": {
+   "south": 21,
+   "west": 73,
+   "points": 62500
+  },
+  "N21E074": {
+   "south": 21,
+   "west": 74,
+   "points": 62500
+  },
+  "N21E075": {
+   "south": 21,
+   "west": 75,
+   "points": 62500
+  },
+  "N21E076": {
+   "south": 21,
+   "west": 76,
+   "points": 62500
+  },
+  "N21E077": {
+   "south": 21,
+   "west": 77,
+   "points": 62500
+  },
+  "N21E078": {
+   "south": 21,
+   "west": 78,
+   "points": 62500
+  },
+  "N21E079": {
+   "south": 21,
+   "west": 79,
+   "points": 62500
+  },
+  "N21E080": {
+   "south": 21,
+   "west": 80,
+   "points": 62500
+  },
+  "N21E081": {
+   "south": 21,
+   "west": 81,
+   "points": 62500
+  },
+  "N21E082": {
+   "south": 21,
+   "west": 82,
+   "points": 62500
+  },
+  "N21E083": {
+   "south": 21,
+   "west": 83,
+   "points": 62500
+  },
+  "N21E084": {
+   "south": 21,
+   "west": 84,
+   "points": 62500
+  },
+  "N21E085": {
+   "south": 21,
+   "west": 85,
+   "points": 62500
+  },
+  "N21E086": {
+   "south": 21,
+   "west": 86,
+   "points": 62307
+  },
+  "N21E087": {
+   "south": 21,
+   "west": 87,
+   "points": 33673
+  },
+  "N21E088": {
+   "south": 21,
+   "west": 88,
+   "points": 34320
+  },
+  "N21E089": {
+   "south": 21,
+   "west": 89,
+   "points": 5709
+  },
+  "N21E092": {
+   "south": 21,
+   "west": 92,
+   "points": 1588
+  },
+  "N21E093": {
+   "south": 21,
+   "west": 93,
+   "points": 287
+  },
+  "N22E068": {
+   "south": 22,
+   "west": 68,
+   "points": 6357
+  },
+  "N22E069": {
+   "south": 22,
+   "west": 69,
+   "points": 57809
+  },
+  "N22E070": {
+   "south": 22,
+   "west": 70,
+   "points": 61992
+  },
+  "N22E071": {
+   "south": 22,
+   "west": 71,
+   "points": 62500
+  },
+  "N22E072": {
+   "south": 22,
+   "west": 72,
+   "points": 62500
+  },
+  "N22E073": {
+   "south": 22,
+   "west": 73,
+   "points": 62500
+  },
+  "N22E074": {
+   "south": 22,
+   "west": 74,
+   "points": 62500
+  },
+  "N22E075": {
+   "south": 22,
+   "west": 75,
+   "points": 62500
+  },
+  "N22E076": {
+   "south": 22,
+   "west": 76,
+   "points": 62500
+  },
+  "N22E077": {
+   "south": 22,
+   "west": 77,
+   "points": 62500
+  },
+  "N22E078": {
+   "south": 22,
+   "west": 78,
+   "points": 62500
+  },
+  "N22E079": {
+   "south": 22,
+   "west": 79,
+   "points": 62500
+  },
+  "N22E080": {
+   "south": 22,
+   "west": 80,
+   "points": 62500
+  },
+  "N22E081": {
+   "south": 22,
+   "west": 81,
+   "points": 62500
+  },
+  "N22E082": {
+   "south": 22,
+   "west": 82,
+   "points": 62500
+  },
+  "N22E083": {
+   "south": 22,
+   "west": 83,
+   "points": 62500
+  },
+  "N22E084": {
+   "south": 22,
+   "west": 84,
+   "points": 62500
+  },
+  "N22E085": {
+   "south": 22,
+   "west": 85,
+   "points": 62500
+  },
+  "N22E086": {
+   "south": 22,
+   "west": 86,
+   "points": 62500
+  },
+  "N22E087": {
+   "south": 22,
+   "west": 87,
+   "points": 62500
+  },
+  "N22E088": {
+   "south": 22,
+   "west": 88,
+   "points": 62500
+  },
+  "N22E089": {
+   "south": 22,
+   "west": 89,
+   "points": 7202
+  },
+  "N22E091": {
+   "south": 22,
+   "west": 91,
+   "points": 1657
+  },
+  "N22E092": {
+   "south": 22,
+   "west": 92,
+   "points": 33229
+  },
+  "N22E093": {
+   "south": 22,
+   "west": 93,
+   "points": 13119
+  },
+  "N23E068": {
+   "south": 23,
+   "west": 68,
+   "points": 47090
+  },
+  "N23E069": {
+   "south": 23,
+   "west": 69,
+   "points": 62500
+  },
+  "N23E070": {
+   "south": 23,
+   "west": 70,
+   "points": 62500
+  },
+  "N23E071": {
+   "south": 23,
+   "west": 71,
+   "points": 62500
+  },
+  "N23E072": {
+   "south": 23,
+   "west": 72,
+   "points": 62500
+  },
+  "N23E073": {
+   "south": 23,
+   "west": 73,
+   "points": 62500
+  },
+  "N23E074": {
+   "south": 23,
+   "west": 74,
+   "points": 62500
+  },
+  "N23E075": {
+   "south": 23,
+   "west": 75,
+   "points": 62500
+  },
+  "N23E076": {
+   "south": 23,
+   "west": 76,
+   "points": 62500
+  },
+  "N23E077": {
+   "south": 23,
+   "west": 77,
+   "points": 62500
+  },
+  "N23E078": {
+   "south": 23,
+   "west": 78,
+   "points": 62500
+  },
+  "N23E079": {
+   "south": 23,
+   "west": 79,
+   "points": 62500
+  },
+  "N23E080": {
+   "south": 23,
+   "west": 80,
+   "points": 62500
+  },
+  "N23E081": {
+   "south": 23,
+   "west": 81,
+   "points": 62500
+  },
+  "N23E082": {
+   "south": 23,
+   "west": 82,
+   "points": 62500
+  },
+  "N23E083": {
+   "south": 23,
+   "west": 83,
+   "points": 62500
+  },
+  "N23E084": {
+   "south": 23,
+   "west": 84,
+   "points": 62500
+  },
+  "N23E085": {
+   "south": 23,
+   "west": 85,
+   "points": 62500
+  },
+  "N23E086": {
+   "south": 23,
+   "west": 86,
+   "points": 62500
+  },
+  "N23E087": {
+   "south": 23,
+   "west": 87,
+   "points": 62500
+  },
+  "N23E088": {
+   "south": 23,
+   "west": 88,
+   "points": 55755
+  },
+  "N23E091": {
+   "south": 23,
+   "west": 91,
+   "points": 47681
+  },
+  "N23E092": {
+   "south": 23,
+   "west": 92,
+   "points": 51857
+  },
+  "N23E093": {
+   "south": 23,
+   "west": 93,
+   "points": 32481
+  },
+  "N23E094": {
+   "south": 23,
+   "west": 94,
+   "points": 2896
+  },
+  "N24E068": {
+   "south": 24,
+   "west": 68,
+   "points": 11630
+  },
+  "N24E069": {
+   "south": 24,
+   "west": 69,
+   "points": 22886
+  },
+  "N24E070": {
+   "south": 24,
+   "west": 70,
+   "points": 33265
+  },
+  "N24E071": {
+   "south": 24,
+   "west": 71,
+   "points": 62500
+  },
+  "N24E072": {
+   "south": 24,
+   "west": 72,
+   "points": 62500
+  },
+  "N24E073": {
+   "south": 24,
+   "west": 73,
+   "points": 62500
+  },
+  "N24E074": {
+   "south": 24,
+   "west": 74,
+   "points": 62500
+  },
+  "N24E075": {
+   "south": 24,
+   "west": 75,
+   "points": 62500
+  },
+  "N24E076": {
+   "south": 24,
+   "west": 76,
+   "points": 62500
+  },
+  "N24E077": {
+   "south": 24,
+   "west": 77,
+   "points": 62500
+  },
+  "N24E078": {
+   "south": 24,
+   "west": 78,
+   "points": 62500
+  },
+  "N24E079": {
+   "south": 24,
+   "west": 79,
+   "points": 62500
+  },
+  "N24E080": {
+   "south": 24,
+   "west": 80,
+   "points": 62500
+  },
+  "N24E081": {
+   "south": 24,
+   "west": 81,
+   "points": 62500
+  },
+  "N24E082": {
+   "south": 24,
+   "west": 82,
+   "points": 62500
+  },
+  "N24E083": {
+   "south": 24,
+   "west": 83,
+   "points": 62500
+  },
+  "N24E084": {
+   "south": 24,
+   "west": 84,
+   "points": 62500
+  },
+  "N24E085": {
+   "south": 24,
+   "west": 85,
+   "points": 62500
+  },
+  "N24E086": {
+   "south": 24,
+   "west": 86,
+   "points": 62500
+  },
+  "N24E087": {
+   "south": 24,
+   "west": 87,
+   "points": 62500
+  },
+  "N24E088": {
+   "south": 24,
+   "west": 88,
+   "points": 36593
+  },
+  "N24E091": {
+   "south": 24,
+   "west": 91,
+   "points": 11697
+  },
+  "N24E092": {
+   "south": 24,
+   "west": 92,
+   "points": 58226
+  },
+  "N24E093": {
+   "south": 24,
+   "west": 93,
+   "points": 62500
+  },
+  "N24E094": {
+   "south": 24,
+   "west": 94,
+   "points": 33202
+  },
+  "N25E070": {
+   "south": 25,
+   "west": 70,
+   "points": 38204
+  },
+  "N25E071": {
+   "south": 25,
+   "west": 71,
+   "points": 62500
+  },
+  "N25E072": {
+   "south": 25,
+   "west": 72,
+   "points": 62500
+  },
+  "N25E073": {
+   "south": 25,
+   "west": 73,
+   "points": 62500
+  },
+  "N25E074": {
+   "south": 25,
+   "west": 74,
+   "points": 62500
+  },
+  "N25E075": {
+   "south": 25,
+   "west": 75,
+   "points": 62500
+  },
+  "N25E076": {
+   "south": 25,
+   "west": 76,
+   "points": 62500
+  },
+  "N25E077": {
+   "south": 25,
+   "west": 77,
+   "points": 62500
+  },
+  "N25E078": {
+   "south": 25,
+   "west": 78,
+   "points": 62500
+  },
+  "N25E079": {
+   "south": 25,
+   "west": 79,
+   "points": 62500
+  },
+  "N25E080": {
+   "south": 25,
+   "west": 80,
+   "points": 62500
+  },
+  "N25E081": {
+   "south": 25,
+   "west": 81,
+   "points": 62500
+  },
+  "N25E082": {
+   "south": 25,
+   "west": 82,
+   "points": 62500
+  },
+  "N25E083": {
+   "south": 25,
+   "west": 83,
+   "points": 62500
+  },
+  "N25E084": {
+   "south": 25,
+   "west": 84,
+   "points": 62500
+  },
+  "N25E085": {
+   "south": 25,
+   "west": 85,
+   "points": 62500
+  },
+  "N25E086": {
+   "south": 25,
+   "west": 86,
+   "points": 62500
+  },
+  "N25E087": {
+   "south": 25,
+   "west": 87,
+   "points": 62500
+  },
+  "N25E088": {
+   "south": 25,
+   "west": 88,
+   "points": 46935
+  },
+  "N25E089": {
+   "south": 25,
+   "west": 89,
+   "points": 14781
+  },
+  "N25E090": {
+   "south": 25,
+   "west": 90,
+   "points": 55134
+  },
+  "N25E091": {
+   "south": 25,
+   "west": 91,
+   "points": 56016
+  },
+  "N25E092": {
+   "south": 25,
+   "west": 92,
+   "points": 61275
+  },
+  "N25E093": {
+   "south": 25,
+   "west": 93,
+   "points": 62500
+  },
+  "N25E094": {
+   "south": 25,
+   "west": 94,
+   "points": 54911
+  },
+  "N25E095": {
+   "south": 25,
+   "west": 95,
+   "points": 2551
+  },
+  "N26E069": {
+   "south": 26,
+   "west": 69,
+   "points": 18553
+  },
+  "N26E070": {
+   "south": 26,
+   "west": 70,
+   "points": 61844
+  },
+  "N26E071": {
+   "south": 26,
+   "west": 71,
+   "points": 62500
+  },
+  "N26E072": {
+   "south": 26,
+   "west": 72,
+   "points": 62500
+  },
+  "N26E073": {
+   "south": 26,
+   "west": 73,
+   "points": 62500
+  },
+  "N26E074": {
+   "south": 26,
+   "west": 74,
+   "points": 62500
+  },
+  "N26E075": {
+   "south": 26,
+   "west": 75,
+   "points": 62500
+  },
+  "N26E076": {
+   "south": 26,
+   "west": 76,
+   "points": 62500
+  },
+  "N26E077": {
+   "south": 26,
+   "west": 77,
+   "points": 62500
+  },
+  "N26E078": {
+   "south": 26,
+   "west": 78,
+   "points": 62500
+  },
+  "N26E079": {
+   "south": 26,
+   "west": 79,
+   "points": 62500
+  },
+  "N26E080": {
+   "south": 26,
+   "west": 80,
+   "points": 62500
+  },
+  "N26E081": {
+   "south": 26,
+   "west": 81,
+   "points": 62500
+  },
+  "N26E082": {
+   "south": 26,
+   "west": 82,
+   "points": 62500
+  },
+  "N26E083": {
+   "south": 26,
+   "west": 83,
+   "points": 62500
+  },
+  "N26E084": {
+   "south": 26,
+   "west": 84,
+   "points": 62500
+  },
+  "N26E085": {
+   "south": 26,
+   "west": 85,
+   "points": 53437
+  },
+  "N26E086": {
+   "south": 26,
+   "west": 86,
+   "points": 38626
+  },
+  "N26E087": {
+   "south": 26,
+   "west": 87,
+   "points": 32323
+  },
+  "N26E088": {
+   "south": 26,
+   "west": 88,
+   "points": 54635
+  },
+  "N26E089": {
+   "south": 26,
+   "west": 89,
+   "points": 57557
+  },
+  "N26E090": {
+   "south": 26,
+   "west": 90,
+   "points": 58757
+  },
+  "N26E091": {
+   "south": 26,
+   "west": 91,
+   "points": 59557
+  },
+  "N26E092": {
+   "south": 26,
+   "west": 92,
+   "points": 62499
+  },
+  "N26E093": {
+   "south": 26,
+   "west": 93,
+   "points": 62500
+  },
+  "N26E094": {
+   "south": 26,
+   "west": 94,
+   "points": 62500
+  },
+  "N26E095": {
+   "south": 26,
+   "west": 95,
+   "points": 24430
+  },
+  "N27E069": {
+   "south": 27,
+   "west": 69,
+   "points": 16956
+  },
+  "N27E070": {
+   "south": 27,
+   "west": 70,
+   "points": 59855
+  },
+  "N27E071": {
+   "south": 27,
+   "west": 71,
+   "points": 61100
+  },
+  "N27E072": {
+   "south": 27,
+   "west": 72,
+   "points": 62500
+  },
+  "N27E073": {
+   "south": 27,
+   "west": 73,
+   "points": 62500
+  },
+  "N27E074": {
+   "south": 27,
+   "west": 74,
+   "points": 62500
+  },
+  "N27E075": {
+   "south": 27,
+   "west": 75,
+   "points": 62500
+  },
+  "N27E076": {
+   "south": 27,
+   "west": 76,
+   "points": 62500
+  },
+  "N27E077": {
+   "south": 27,
+   "west": 77,
+   "points": 62500
+  },
+  "N27E078": {
+   "south": 27,
+   "west": 78,
+   "points": 62500
+  },
+  "N27E079": {
+   "south": 27,
+   "west": 79,
+   "points": 62500
+  },
+  "N27E080": {
+   "south": 27,
+   "west": 80,
+   "points": 62500
+  },
+  "N27E081": {
+   "south": 27,
+   "west": 81,
+   "points": 62500
+  },
+  "N27E082": {
+   "south": 27,
+   "west": 82,
+   "points": 52673
+  },
+  "N27E083": {
+   "south": 27,
+   "west": 83,
+   "points": 35051
+  },
+  "N27E084": {
+   "south": 27,
+   "west": 84,
+   "points": 22572
+  },
+  "N27E087": {
+   "south": 27,
+   "west": 87,
+   "points": 969
+  },
+  "N27E088": {
+   "south": 27,
+   "west": 88,
+   "points": 53453
+  },
+  "N27E091": {
+   "south": 27,
+   "west": 91,
+   "points": 14839
+  },
+  "N27E092": {
+   "south": 27,
+   "west": 92,
+   "points": 58324
+  },
+  "N27E093": {
+   "south": 27,
+   "west": 93,
+   "points": 62500
+  },
+  "N27E094": {
+   "south": 27,
+   "west": 94,
+   "points": 62500
+  },
+  "N27E095": {
+   "south": 27,
+   "west": 95,
+   "points": 62483
+  },
+  "N27E096": {
+   "south": 27,
+   "west": 96,
+   "points": 49844
+  },
+  "N27E097": {
+   "south": 27,
+   "west": 97,
+   "points": 10352
+  },
+  "N28E070": {
+   "south": 28,
+   "west": 70,
+   "points": 3093
+  },
+  "N28E071": {
+   "south": 28,
+   "west": 71,
+   "points": 3447
+  },
+  "N28E072": {
+   "south": 28,
+   "west": 72,
+   "points": 54070
+  },
+  "N28E073": {
+   "south": 28,
+   "west": 73,
+   "points": 62500
+  },
+  "N28E074": {
+   "south": 28,
+   "west": 74,
+   "points": 62500
+  },
+  "N28E075": {
+   "south": 28,
+   "west": 75,
+   "points": 62500
+  },
+  "N28E076": {
+   "south": 28,
+   "west": 76,
+   "points": 62500
+  },
+  "N28E077": {
+   "south": 28,
+   "west": 77,
+   "points": 62500
+  },
+  "N28E078": {
+   "south": 28,
+   "west": 78,
+   "points": 62500
+  },
+  "N28E079": {
+   "south": 28,
+   "west": 79,
+   "points": 62500
+  },
+  "N28E080": {
+   "south": 28,
+   "west": 80,
+   "points": 50243
+  },
+  "N28E081": {
+   "south": 28,
+   "west": 81,
+   "points": 16755
+  },
+  "N28E088": {
+   "south": 28,
+   "west": 88,
+   "points": 3040
+  },
+  "N28E092": {
+   "south": 28,
+   "west": 92,
+   "points": 6219
+  },
+  "N28E093": {
+   "south": 28,
+   "west": 93,
+   "points": 42181
+  },
+  "N28E094": {
+   "south": 28,
+   "west": 94,
+   "points": 62273
+  },
+  "N28E095": {
+   "south": 28,
+   "west": 95,
+   "points": 62500
+  },
+  "N28E096": {
+   "south": 28,
+   "west": 96,
+   "points": 49268
+  },
+  "N28E097": {
+   "south": 28,
+   "west": 97,
+   "points": 10178
+  },
+  "N29E072": {
+   "south": 29,
+   "west": 72,
+   "points": 2720
+  },
+  "N29E073": {
+   "south": 29,
+   "west": 73,
+   "points": 56019
+  },
+  "N29E074": {
+   "south": 29,
+   "west": 74,
+   "points": 62500
+  },
+  "N29E075": {
+   "south": 29,
+   "west": 75,
+   "points": 62500
+  },
+  "N29E076": {
+   "south": 29,
+   "west": 76,
+   "points": 62500
+  },
+  "N29E077": {
+   "south": 29,
+   "west": 77,
+   "points": 62500
+  },
+  "N29E078": {
+   "south": 29,
+   "west": 78,
+   "points": 62500
+  },
+  "N29E079": {
+   "south": 29,
+   "west": 79,
+   "points": 62500
+  },
+  "N29E080": {
+   "south": 29,
+   "west": 80,
+   "points": 29952
+  },
+  "N29E094": {
+   "south": 29,
+   "west": 94,
+   "points": 15190
+  },
+  "N29E095": {
+   "south": 29,
+   "west": 95,
+   "points": 17614
+  },
+  "N29E096": {
+   "south": 29,
+   "west": 96,
+   "points": 12337
+  },
+  "N30E073": {
+   "south": 30,
+   "west": 73,
+   "points": 10239
+  },
+  "N30E074": {
+   "south": 30,
+   "west": 74,
+   "points": 57443
+  },
+  "N30E075": {
+   "south": 30,
+   "west": 75,
+   "points": 62500
+  },
+  "N30E076": {
+   "south": 30,
+   "west": 76,
+   "points": 62500
+  },
+  "N30E077": {
+   "south": 30,
+   "west": 77,
+   "points": 62500
+  },
+  "N30E078": {
+   "south": 30,
+   "west": 78,
+   "points": 62500
+  },
+  "N30E079": {
+   "south": 30,
+   "west": 79,
+   "points": 62411
+  },
+  "N30E080": {
+   "south": 30,
+   "west": 80,
+   "points": 38649
+  },
+  "N30E081": {
+   "south": 30,
+   "west": 81,
+   "points": 922
+  },
+  "N31E074": {
+   "south": 31,
+   "west": 74,
+   "points": 31847
+  },
+  "N31E075": {
+   "south": 31,
+   "west": 75,
+   "points": 62500
+  },
+  "N31E076": {
+   "south": 31,
+   "west": 76,
+   "points": 62500
+  },
+  "N31E077": {
+   "south": 31,
+   "west": 77,
+   "points": 62500
+  },
+  "N31E078": {
+   "south": 31,
+   "west": 78,
+   "points": 56653
+  },
+  "N31E079": {
+   "south": 31,
+   "west": 79,
+   "points": 13979
+  },
+  "N32E073": {
+   "south": 32,
+   "west": 73,
+   "points": 1188
+  },
+  "N32E074": {
+   "south": 32,
+   "west": 74,
+   "points": 27424
+  },
+  "N32E075": {
+   "south": 32,
+   "west": 75,
+   "points": 59648
+  },
+  "N32E076": {
+   "south": 32,
+   "west": 76,
+   "points": 62500
+  },
+  "N32E077": {
+   "south": 32,
+   "west": 77,
+   "points": 62500
+  },
+  "N32E078": {
+   "south": 32,
+   "west": 78,
+   "points": 54007
+  },
+  "N32E079": {
+   "south": 32,
+   "west": 79,
+   "points": 22950
+  },
+  "N33E073": {
+   "south": 33,
+   "west": 73,
+   "points": 31030
+  },
+  "N33E074": {
+   "south": 33,
+   "west": 74,
+   "points": 62500
+  },
+  "N33E075": {
+   "south": 33,
+   "west": 75,
+   "points": 62500
+  },
+  "N33E076": {
+   "south": 33,
+   "west": 76,
+   "points": 62500
+  },
+  "N33E077": {
+   "south": 33,
+   "west": 77,
+   "points": 62500
+  },
+  "N33E078": {
+   "south": 33,
+   "west": 78,
+   "points": 62500
+  },
+  "N33E079": {
+   "south": 33,
+   "west": 79,
+   "points": 16690
+  },
+  "N34E073": {
+   "south": 34,
+   "west": 73,
+   "points": 31441
+  },
+  "N34E074": {
+   "south": 34,
+   "west": 74,
+   "points": 62500
+  },
+  "N34E075": {
+   "south": 34,
+   "west": 75,
+   "points": 62500
+  },
+  "N34E076": {
+   "south": 34,
+   "west": 76,
+   "points": 62500
+  },
+  "N34E077": {
+   "south": 34,
+   "west": 77,
+   "points": 62500
+  },
+  "N34E078": {
+   "south": 34,
+   "west": 78,
+   "points": 62500
+  },
+  "N34E079": {
+   "south": 34,
+   "west": 79,
+   "points": 49746
+  },
+  "N34E080": {
+   "south": 34,
+   "west": 80,
+   "points": 4257
+  },
+  "N35E072": {
+   "south": 35,
+   "west": 72,
+   "points": 7224
+  },
+  "N35E073": {
+   "south": 35,
+   "west": 73,
+   "points": 37416
+  },
+  "N35E074": {
+   "south": 35,
+   "west": 74,
+   "points": 62500
+  },
+  "N35E075": {
+   "south": 35,
+   "west": 75,
+   "points": 62500
+  },
+  "N35E076": {
+   "south": 35,
+   "west": 76,
+   "points": 61498
+  },
+  "N35E077": {
+   "south": 35,
+   "west": 77,
+   "points": 44465
+  },
+  "N35E078": {
+   "south": 35,
+   "west": 78,
+   "points": 53305
+  },
+  "N35E079": {
+   "south": 35,
+   "west": 79,
+   "points": 58224
+  },
+  "N35E080": {
+   "south": 35,
+   "west": 80,
+   "points": 16706
+  },
+  "N36E072": {
+   "south": 36,
+   "west": 72,
+   "points": 14107
+  },
+  "N36E073": {
+   "south": 36,
+   "west": 73,
+   "points": 53919
+  },
+  "N36E074": {
+   "south": 36,
+   "west": 74,
+   "points": 61781
+  },
+  "N36E075": {
+   "south": 36,
+   "west": 75,
+   "points": 54140
+  },
+  "N36E076": {
+   "south": 36,
+   "west": 76,
+   "points": 19905
+  },
+  "N37E074": {
+   "south": 37,
+   "west": 74,
+   "points": 4076
+  },
+  "N37E075": {
+   "south": 37,
+   "west": 75,
+   "points": 2715
+  }
+ }
+}

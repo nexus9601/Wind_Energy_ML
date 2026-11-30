@@ -1,0 +1,20 @@
+{
+ "rows": 1577952,
+ "sites": 12,
+ "years": [
+  2010,
+  2024
+ ],
+ "checks": {
+  "all_site_years_present": true,
+  "no_missing_hours": true,
+  "wind_non_negative": true,
+  "humidity_0_100": true,
+  "pressure_plausible": true
+ },
+ "strongest_event": {
+  "site": "Kutch (Mandvi)",
+  "time_utc": "2023-06-15 15:00:00",
+  "ws100": 32.20000076293945
+ }
+}

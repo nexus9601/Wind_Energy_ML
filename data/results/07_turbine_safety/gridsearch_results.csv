@@ -7,7 +7,7 @@ SVM (RBF kernel),"{'clf__C': 0.1, 'rbf__gamma': 0.02}",0.7262317139730693,0.0533
 SVM (RBF kernel),"{'clf__C': 0.1, 'rbf__gamma': 0.1}",0.290525946673156,0.09163359664928959,4
 SVM (RBF kernel),"{'clf__C': 1.0, 'rbf__gamma': 0.02}",0.8076666088925833,0.034161761029463784,1
 SVM (RBF kernel),"{'clf__C': 1.0, 'rbf__gamma': 0.1}",0.42685951378016684,0.09190396275283619,3
-Random Forest,"{'max_depth': 10, 'min_samples_leaf': 20}",0.9048866746046479,0.028888495259588965,1
-Random Forest,"{'max_depth': 10, 'min_samples_leaf': 50}",0.8586952517658653,0.04102664554109063,3
-Random Forest,"{'max_depth': 16, 'min_samples_leaf': 20}",0.9048866746046479,0.028888495259588965,1
-Random Forest,"{'max_depth': 16, 'min_samples_leaf': 50}",0.8586952517658653,0.04102664554109063,3
+Random Forest,"{'max_depth': 10, 'min_samples_leaf': 20}",0.9008883581063314,0.03293138445419655,1
+Random Forest,"{'max_depth': 10, 'min_samples_leaf': 50}",0.8592531157240062,0.040278283737651285,3
+Random Forest,"{'max_depth': 16, 'min_samples_leaf': 20}",0.9008883581063314,0.03293138445419655,1
+Random Forest,"{'max_depth': 16, 'min_samples_leaf': 50}",0.8592531157240062,0.040278283737651285,3

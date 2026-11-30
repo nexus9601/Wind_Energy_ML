@@ -1,29 +1,29 @@
 {
- "representation": "scaled",
+ "representation": "pca",
  "k": 5,
- "silhouette": 0.33830928802490234,
- "ari_scaled_vs_pca": 0.9926784820984323,
+ "silhouette": 0.3384300172328949,
+ "ari_scaled_vs_pca": 0.9763846270689645,
  "tiers": {
-  "4": "Low",
-  "2": "Low",
-  "0": "Moderate",
-  "1": "High",
-  "3": "Very high"
+  "0": "Low",
+  "1": "Low",
+  "4": "Moderate",
+  "3": "High",
+  "2": "Very high"
  },
  "category_share_pct": {
   "Very high": 1.05,
-  "High": 19.43,
-  "Moderate": 8.74,
-  "Low": 46.71,
+  "High": 19.53,
+  "Moderate": 8.72,
+  "Low": 46.63,
   "Excluded (constraint)": 24.04,
   "No data": 0.03
  },
  "dbscan": {
-  "eps": 0.7507038381141216,
-  "min_samples": 10,
-  "clusters": 6,
-  "noise_pct": 1.154,
-  "ari_vs_kmeans": 0.021993896413379378
+  "eps": 0.7142693054574522,
+  "min_samples": 8,
+  "clusters": 5,
+  "noise_pct": 1.126,
+  "ari_vs_kmeans": 0.022328487710574024
  },
  "candidate_areas": 256
 }

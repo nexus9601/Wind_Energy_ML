@@ -35,7 +35,7 @@ SVM (RBF kernel),Hot desert,Jaisalmer,9,0.7777777777777778,0.2916666666666667,17
 SVM (RBF kernel),Southern wind corridor,Muppandal,0,,,0
 SVM (RBF kernel),Southern wind corridor,Tuticorin,0,,,0
 SVM (RBF kernel),Western Ghats,Satara (Chalkewadi),0,,,0
-Random Forest,Arabian Sea coast,Kutch (Mandvi),105,0.9428571428571428,0.8389830508474576,19
+Random Forest,Arabian Sea coast,Kutch (Mandvi),105,0.9619047619047619,0.8416666666666667,19
 Random Forest,Bay of Bengal coast,Chennai,47,1.0,0.7966101694915254,12
 Random Forest,Bay of Bengal coast,Puri,0,,,0
 Random Forest,Bay of Bengal coast,Sagar Island,38,0.8157894736842105,0.4696969696969697,35
