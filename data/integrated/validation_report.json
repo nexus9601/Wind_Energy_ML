@@ -1,0 +1,226 @@
+{
+ "rows": 19475568,
+ "tiles_processed": 400,
+ "tiles_missing": [],
+ "checks": {
+  "all_tiles_processed": true,
+  "row_count_matches_manifest": true,
+  "row_count_matches_expected": true,
+  "no_duplicate_grid_cells": true,
+  "slope_within_0_90": true,
+  "elevation_std_non_negative": true,
+  "elevation_plausible_-500_9000": false,
+  "landcover_pct_within_0_100": true,
+  "landcover_pct_sum_to_100": true,
+  "wind_values_complete": true
+ },
+ "missing_values_pct": {
+  "wind_speed": 0.0,
+  "weibull_a": 0.0,
+  "weibull_k": 0.0,
+  "air_density": 0.0,
+  "wind_power_density": 0.0,
+  "elevation_m": 0.0,
+  "slope_deg": 0.0,
+  "elevation_std_500m": 0.0,
+  "terrain_valid_frac": 0.0,
+  "tree_pct": 0.0296,
+  "shrub_pct": 0.0296,
+  "grass_pct": 0.0296,
+  "cropland_pct": 0.0296,
+  "builtup_pct": 0.0296,
+  "bare_pct": 0.0296,
+  "snow_pct": 0.0296,
+  "water_pct": 0.0296,
+  "wetland_pct": 0.0296,
+  "mangrove_pct": 0.0296,
+  "moss_pct": 0.0296,
+  "non_water_pct": 0.0296,
+  "wc_valid_frac": 0.0
+ },
+ "ranges": {
+  "wind_speed": [
+   0.5559999942779541,
+   14.237000465393066
+  ],
+  "weibull_a": [
+   0.6230000257492065,
+   16.05299949645996
+  ],
+  "weibull_k": [
+   0.7020000219345093,
+   3.2079999446868896
+  ],
+  "air_density": [
+   0.5730000138282776,
+   1.1710000038146973
+  ],
+  "wind_power_density": [
+   0.20399999618530273,
+   6501.10009765625
+  ],
+  "elevation_m": [
+   -4404.10400390625,
+   8411.8544921875
+  ],
+  "slope_deg": [
+   0.0,
+   78.86418914794922
+  ],
+  "elevation_std_500m": [
+   0.0,
+   1090.925537109375
+  ],
+  "terrain_valid_frac": [
+   1.0,
+   1.0
+  ],
+  "tree_pct": [
+   0.0,
+   100.0
+  ],
+  "shrub_pct": [
+   0.0,
+   100.0
+  ],
+  "grass_pct": [
+   0.0,
+   100.0
+  ],
+  "cropland_pct": [
+   0.0,
+   100.0
+  ],
+  "builtup_pct": [
+   0.0,
+   100.0
+  ],
+  "bare_pct": [
+   0.0,
+   100.0
+  ],
+  "snow_pct": [
+   0.0,
+   100.0
+  ],
+  "water_pct": [
+   0.0,
+   100.0
+  ],
+  "wetland_pct": [
+   0.0,
+   100.0
+  ],
+  "mangrove_pct": [
+   0.0,
+   100.0
+  ],
+  "moss_pct": [
+   0.0,
+   100.0
+  ],
+  "non_water_pct": [
+   0.0,
+   100.0
+  ],
+  "wc_valid_frac": [
+   0.0,
+   1.0
+  ]
+ },
+ "flag_counts": {
+  "flag_water": 997305,
+  "flag_wetland_mangrove": 77213,
+  "flag_builtup": 325955,
+  "flag_snow_ice": 314980,
+  "flag_steep": 3231396,
+  "constrained": 4681780,
+  "flag_terrain_missing": 0,
+  "flag_landcover_missing": 5759
+ },
+ "flag_pct": {
+  "flag_water": 5.121,
+  "flag_wetland_mangrove": 0.396,
+  "flag_builtup": 1.674,
+  "flag_snow_ice": 1.617,
+  "flag_steep": 16.592,
+  "constrained": 24.039,
+  "flag_terrain_missing": 0.0,
+  "flag_landcover_missing": 0.03
+ },
+ "constraint_rules": {
+  "flag_water": [
+   [
+    "water_pct"
+   ],
+   50.0
+  ],
+  "flag_wetland_mangrove": [
+   [
+    "wetland_pct",
+    "mangrove_pct"
+   ],
+   20.0
+  ],
+  "flag_builtup": [
+   [
+    "builtup_pct"
+   ],
+   30.0
+  ],
+  "flag_snow_ice": [
+   [
+    "snow_pct"
+   ],
+   50.0
+  ],
+  "flag_steep": [
+   [
+    "slope_deg"
+   ],
+   15.0
+  ]
+ },
+ "worst_terrain_tiles": [
+  {
+   "tile": "N06E093",
+   "terrain_missing_pct": 0.0
+  },
+  {
+   "tile": "N06E094",
+   "terrain_missing_pct": 0.0
+  },
+  {
+   "tile": "N07E077",
+   "terrain_missing_pct": 0.0
+  },
+  {
+   "tile": "N07E093",
+   "terrain_missing_pct": 0.0
+  },
+  {
+   "tile": "N07E094",
+   "terrain_missing_pct": 0.0
+  },
+  {
+   "tile": "N08E072",
+   "terrain_missing_pct": 0.0
+  },
+  {
+   "tile": "N08E073",
+   "terrain_missing_pct": 0.0
+  },
+  {
+   "tile": "N08E076",
+   "terrain_missing_pct": 0.0
+  },
+  {
+   "tile": "N08E077",
+   "terrain_missing_pct": 0.0
+  },
+  {
+   "tile": "N08E078",
+   "terrain_missing_pct": 0.0
+  }
+ ]
+}

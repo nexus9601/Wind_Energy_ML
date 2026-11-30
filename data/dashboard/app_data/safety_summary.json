@@ -1,0 +1,201 @@
+{
+ "hazard_threshold_ms": 16.0,
+ "reference_cut_out_ms": 25.0,
+ "hub_height_m": 150,
+ "target_recall": 0.9,
+ "best_model": "Random Forest",
+ "best_model_file": "random_forest.joblib",
+ "thresholds": {
+  "Logistic Regression": {
+   "threshold": 0.9991392320079682,
+   "rule": "recall target",
+   "default": 0.5
+  },
+  "SVM (RBF kernel)": {
+   "threshold": 1.0245107548688612,
+   "rule": "recall target",
+   "default": 0.0
+  },
+  "Random Forest": {
+   "threshold": 0.7981545663346099,
+   "rule": "recall target",
+   "default": 0.5
+  }
+ },
+ "best_params": {
+  "Logistic Regression": {
+   "clf__C": 10.0
+  },
+  "SVM (RBF kernel)": {
+   "clf__C": 1.0,
+   "rbf__gamma": 0.02
+  },
+  "Random Forest": {
+   "max_depth": 10,
+   "min_samples_leaf": 20
+  }
+ },
+ "split": {
+  "train": [
+   2010,
+   2019
+  ],
+  "validation": [
+   2020,
+   2021
+  ],
+  "test": [
+   2022,
+   2024
+  ]
+ },
+ "rows": {
+  "train": 1051704,
+  "validation": 210528,
+  "test": 315636
+ },
+ "hazard_hours": {
+  "train": 553,
+  "validation": 165,
+  "test": 205
+ },
+ "test_metrics": {
+  "Persistence baseline": {
+   "accuracy": 0.9998,
+   "precision": 0.8439,
+   "recall": 0.8439,
+   "f1": 0.8439,
+   "f2": 0.8439,
+   "roc_auc": 0.9995,
+   "pr_auc": 0.9085,
+   "tp": 173,
+   "fp": 32,
+   "fn": 32,
+   "tn": 315399,
+   "threshold": 16.0,
+   "onset_hours": 32,
+   "onset_recall": 0.0
+  },
+  "Logistic Regression": {
+   "accuracy": 0.9996,
+   "precision": 0.663,
+   "recall": 0.8927,
+   "f1": 0.7609,
+   "f2": 0.8349,
+   "roc_auc": 0.9994,
+   "pr_auc": 0.889,
+   "tp": 183,
+   "fp": 93,
+   "fn": 22,
+   "tn": 315338,
+   "threshold": 0.9991,
+   "onset_hours": 32,
+   "onset_recall": 0.3125
+  },
+  "SVM (RBF kernel)": {
+   "accuracy": 0.9994,
+   "precision": 0.5054,
+   "recall": 0.6878,
+   "f1": 0.5826,
+   "f2": 0.6415,
+   "roc_auc": 0.9979,
+   "pr_auc": 0.5486,
+   "tp": 141,
+   "fp": 138,
+   "fn": 64,
+   "tn": 315293,
+   "threshold": 1.0245,
+   "onset_hours": 32,
+   "onset_recall": 0.4375
+  },
+  "Random Forest": {
+   "accuracy": 0.9997,
+   "precision": 0.6827,
+   "recall": 0.9024,
+   "f1": 0.7773,
+   "f2": 0.8478,
+   "roc_auc": 0.9926,
+   "pr_auc": 0.8708,
+   "tp": 185,
+   "fp": 86,
+   "fn": 20,
+   "tn": 315345,
+   "threshold": 0.7982,
+   "onset_hours": 32,
+   "onset_recall": 0.4688
+  }
+ },
+ "confusion_matrices_test": {
+  "Persistence baseline": [
+   [
+    315399,
+    32
+   ],
+   [
+    32,
+    173
+   ]
+  ],
+  "Logistic Regression": [
+   [
+    315338,
+    93
+   ],
+   [
+    22,
+    183
+   ]
+  ],
+  "SVM (RBF kernel)": [
+   [
+    315293,
+    138
+   ],
+   [
+    64,
+    141
+   ]
+  ],
+  "Random Forest": [
+   [
+    315345,
+    86
+   ],
+   [
+    20,
+    185
+   ]
+  ]
+ },
+ "features": [
+  "ws10",
+  "ws100",
+  "ws150",
+  "gust10",
+  "gust_factor",
+  "shear_alpha",
+  "air_density",
+  "dynamic_pressure",
+  "temp_c",
+  "rh_pct",
+  "pressure_msl_hpa",
+  "precip_mm",
+  "wd100_sin",
+  "wd100_cos",
+  "ws150_lag1",
+  "ws150_lag2",
+  "ws150_lag3",
+  "ws150_change_1h",
+  "ws150_change_3h",
+  "ws150_max_6h",
+  "ws150_std_6h",
+  "gust10_max_3h",
+  "pressure_change_3h",
+  "pressure_change_6h",
+  "precip_sum_3h",
+  "hour_sin",
+  "hour_cos",
+  "month_sin",
+  "month_cos"
+ ]
+}

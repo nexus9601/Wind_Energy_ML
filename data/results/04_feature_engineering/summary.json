@@ -1,0 +1,19 @@
+{
+ "total_points": 19475568,
+ "eligible_points": 14788718,
+ "eligible_percent": 75.93,
+ "selected_features": [
+  "wind_speed",
+  "log_wind_power_density",
+  "weibull_k",
+  "elevation_m",
+  "log_slope_deg"
+ ],
+ "dropped_features": [
+  "log_elevation_std_500m",
+  "air_density",
+  "weibull_a"
+ ],
+ "n_components": 4,
+ "variance_explained": 0.9964
+}

@@ -1,0 +1,88 @@
+model,method,feature,importance
+Random Forest,impurity (Gini),ws10,0.11041202630113643
+Random Forest,impurity (Gini),ws100,0.14334852974793866
+Random Forest,impurity (Gini),ws150,0.14039885782765843
+Random Forest,impurity (Gini),gust10,0.05058913818546966
+Random Forest,impurity (Gini),gust_factor,0.008824308447785718
+Random Forest,impurity (Gini),shear_alpha,0.000532232155850494
+Random Forest,impurity (Gini),air_density,0.00011137669452575079
+Random Forest,impurity (Gini),dynamic_pressure,0.16670228817312635
+Random Forest,impurity (Gini),temp_c,0.00014951470424965605
+Random Forest,impurity (Gini),rh_pct,6.829831863723399e-05
+Random Forest,impurity (Gini),pressure_msl_hpa,0.026576390818149245
+Random Forest,impurity (Gini),precip_mm,0.007334334372231634
+Random Forest,impurity (Gini),wd100_sin,0.00018829216778828794
+Random Forest,impurity (Gini),wd100_cos,0.0009654471387933307
+Random Forest,impurity (Gini),ws150_lag1,0.08287926185394805
+Random Forest,impurity (Gini),ws150_lag2,0.05475081910010951
+Random Forest,impurity (Gini),ws150_lag3,0.03831464644739485
+Random Forest,impurity (Gini),ws150_change_1h,0.0014120096966677704
+Random Forest,impurity (Gini),ws150_change_3h,0.0014681411138356448
+Random Forest,impurity (Gini),ws150_max_6h,0.10177885137249232
+Random Forest,impurity (Gini),ws150_std_6h,0.0056462545652600565
+Random Forest,impurity (Gini),gust10_max_3h,0.0527612746067479
+Random Forest,impurity (Gini),pressure_change_3h,4.934919654098547e-05
+Random Forest,impurity (Gini),pressure_change_6h,0.00021109766156018043
+Random Forest,impurity (Gini),precip_sum_3h,0.0042579944944421185
+Random Forest,impurity (Gini),hour_sin,4.797236121951066e-05
+Random Forest,impurity (Gini),hour_cos,6.129511161946667e-05
+Random Forest,impurity (Gini),month_sin,1.2103859808812209e-05
+Random Forest,impurity (Gini),month_cos,0.00014789350501207007
+Logistic Regression,standardised coefficient,ws10,-2.6529739353222164
+Logistic Regression,standardised coefficient,ws100,-0.5827462673371048
+Logistic Regression,standardised coefficient,ws150,-0.2743087991100642
+Logistic Regression,standardised coefficient,gust10,0.5679857393071351
+Logistic Regression,standardised coefficient,gust_factor,3.518456488640793
+Logistic Regression,standardised coefficient,shear_alpha,0.25834150755761354
+Logistic Regression,standardised coefficient,air_density,-2.1865191628683007
+Logistic Regression,standardised coefficient,dynamic_pressure,6.948705711614841
+Logistic Regression,standardised coefficient,temp_c,0.16906757561984842
+Logistic Regression,standardised coefficient,rh_pct,-0.7568189507380394
+Logistic Regression,standardised coefficient,pressure_msl_hpa,-1.9851226573396068
+Logistic Regression,standardised coefficient,precip_mm,-0.07384990717258792
+Logistic Regression,standardised coefficient,wd100_sin,-0.6132986011970876
+Logistic Regression,standardised coefficient,wd100_cos,-0.13823221325650045
+Logistic Regression,standardised coefficient,ws150_lag1,-0.5702341839607007
+Logistic Regression,standardised coefficient,ws150_lag2,-2.511711492132688
+Logistic Regression,standardised coefficient,ws150_lag3,0.1786804280646145
+Logistic Regression,standardised coefficient,ws150_change_1h,1.3358450733131297
+Logistic Regression,standardised coefficient,ws150_change_3h,-0.9351083530497201
+Logistic Regression,standardised coefficient,ws150_max_6h,2.8143010439044334
+Logistic Regression,standardised coefficient,ws150_std_6h,0.06365828358494544
+Logistic Regression,standardised coefficient,gust10_max_3h,0.6643201467993635
+Logistic Regression,standardised coefficient,pressure_change_3h,1.213469417847993
+Logistic Regression,standardised coefficient,pressure_change_6h,-1.5596479942294328
+Logistic Regression,standardised coefficient,precip_sum_3h,0.1017221594307616
+Logistic Regression,standardised coefficient,hour_sin,0.6247977009062926
+Logistic Regression,standardised coefficient,hour_cos,0.6149049894474122
+Logistic Regression,standardised coefficient,month_sin,-0.0031281714004124245
+Logistic Regression,standardised coefficient,month_cos,1.2542748648052853
+Random Forest,permutation (PR-AUC drop),ws10,-0.0046707510716176666
+Random Forest,permutation (PR-AUC drop),ws100,0.0006796964036146861
+Random Forest,permutation (PR-AUC drop),ws150,0.014440054462053839
+Random Forest,permutation (PR-AUC drop),gust10,-0.002758734783185964
+Random Forest,permutation (PR-AUC drop),gust_factor,0.0019045229166126572
+Random Forest,permutation (PR-AUC drop),shear_alpha,0.011724586094890799
+Random Forest,permutation (PR-AUC drop),air_density,-0.00037676647004691866
+Random Forest,permutation (PR-AUC drop),dynamic_pressure,0.013273036902682297
+Random Forest,permutation (PR-AUC drop),temp_c,0.0009602888419765568
+Random Forest,permutation (PR-AUC drop),rh_pct,0.0013720101109094458
+Random Forest,permutation (PR-AUC drop),pressure_msl_hpa,0.005214417637567174
+Random Forest,permutation (PR-AUC drop),precip_mm,0.0008093757569969476
+Random Forest,permutation (PR-AUC drop),wd100_sin,0.0005620148912971098
+Random Forest,permutation (PR-AUC drop),wd100_cos,-0.001361239834917501
+Random Forest,permutation (PR-AUC drop),ws150_lag1,-0.010210118798415565
+Random Forest,permutation (PR-AUC drop),ws150_lag2,-0.005355653896777428
+Random Forest,permutation (PR-AUC drop),ws150_lag3,-0.0025711386499460698
+Random Forest,permutation (PR-AUC drop),ws150_change_1h,0.0029182225093002203
+Random Forest,permutation (PR-AUC drop),ws150_change_3h,0.0013069397718700564
+Random Forest,permutation (PR-AUC drop),ws150_max_6h,0.0018020200740106092
+Random Forest,permutation (PR-AUC drop),ws150_std_6h,0.0005428869981978224
+Random Forest,permutation (PR-AUC drop),gust10_max_3h,0.011903991575961262
+Random Forest,permutation (PR-AUC drop),pressure_change_3h,-0.0002959558384996175
+Random Forest,permutation (PR-AUC drop),pressure_change_6h,0.00024273512182293455
+Random Forest,permutation (PR-AUC drop),precip_sum_3h,0.0015970571058953054
+Random Forest,permutation (PR-AUC drop),hour_sin,-0.0002896385762339859
+Random Forest,permutation (PR-AUC drop),hour_cos,0.00011682557697101359
+Random Forest,permutation (PR-AUC drop),month_sin,-4.591368227731726e-05
+Random Forest,permutation (PR-AUC drop),month_cos,-0.0003122284345805267

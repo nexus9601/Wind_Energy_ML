@@ -1,0 +1,49 @@
+model,zone,site,hazard_hours,recall,precision,false_alarms
+Persistence baseline,Arabian Sea coast,Kutch (Mandvi),105,0.9142857142857143,0.9142857142857143,9
+Persistence baseline,Bay of Bengal coast,Chennai,47,0.8723404255319149,0.8723404255319149,6
+Persistence baseline,Bay of Bengal coast,Puri,0,,,0
+Persistence baseline,Bay of Bengal coast,Sagar Island,38,0.7368421052631579,0.7368421052631579,10
+Persistence baseline,Bay of Bengal coast,Visakhapatnam,0,,,0
+Persistence baseline,Cold desert (Himalaya),Leh,0,,,0
+Persistence baseline,Deccan plateau,Anantapur,6,0.3333333333333333,0.3333333333333333,4
+Persistence baseline,Deccan plateau,Chitradurga,0,,,0
+Persistence baseline,Hot desert,Jaisalmer,9,0.6666666666666666,0.6666666666666666,3
+Persistence baseline,Southern wind corridor,Muppandal,0,,,0
+Persistence baseline,Southern wind corridor,Tuticorin,0,,,0
+Persistence baseline,Western Ghats,Satara (Chalkewadi),0,,,0
+Logistic Regression,Arabian Sea coast,Kutch (Mandvi),105,0.9238095238095239,0.8899082568807339,12
+Logistic Regression,Bay of Bengal coast,Chennai,47,0.9574468085106383,0.75,15
+Logistic Regression,Bay of Bengal coast,Puri,0,,0.0,1
+Logistic Regression,Bay of Bengal coast,Sagar Island,38,0.8421052631578947,0.5245901639344263,29
+Logistic Regression,Bay of Bengal coast,Visakhapatnam,0,,0.0,1
+Logistic Regression,Cold desert (Himalaya),Leh,0,,,0
+Logistic Regression,Deccan plateau,Anantapur,6,0.3333333333333333,0.14285714285714285,12
+Logistic Regression,Deccan plateau,Chitradurga,0,,0.0,5
+Logistic Regression,Hot desert,Jaisalmer,9,0.7777777777777778,0.28,18
+Logistic Regression,Southern wind corridor,Muppandal,0,,,0
+Logistic Regression,Southern wind corridor,Tuticorin,0,,,0
+Logistic Regression,Western Ghats,Satara (Chalkewadi),0,,,0
+SVM (RBF kernel),Arabian Sea coast,Kutch (Mandvi),105,0.6095238095238096,0.7032967032967034,27
+SVM (RBF kernel),Bay of Bengal coast,Chennai,47,0.8297872340425532,0.7358490566037735,14
+SVM (RBF kernel),Bay of Bengal coast,Puri,0,,,0
+SVM (RBF kernel),Bay of Bengal coast,Sagar Island,38,0.7631578947368421,0.37662337662337664,48
+SVM (RBF kernel),Bay of Bengal coast,Visakhapatnam,0,,0.0,1
+SVM (RBF kernel),Cold desert (Himalaya),Leh,0,,,0
+SVM (RBF kernel),Deccan plateau,Anantapur,6,0.3333333333333333,0.11764705882352941,15
+SVM (RBF kernel),Deccan plateau,Chitradurga,0,,0.0,16
+SVM (RBF kernel),Hot desert,Jaisalmer,9,0.7777777777777778,0.2916666666666667,17
+SVM (RBF kernel),Southern wind corridor,Muppandal,0,,,0
+SVM (RBF kernel),Southern wind corridor,Tuticorin,0,,,0
+SVM (RBF kernel),Western Ghats,Satara (Chalkewadi),0,,,0
+Random Forest,Arabian Sea coast,Kutch (Mandvi),105,0.9428571428571428,0.8389830508474576,19
+Random Forest,Bay of Bengal coast,Chennai,47,1.0,0.7966101694915254,12
+Random Forest,Bay of Bengal coast,Puri,0,,,0
+Random Forest,Bay of Bengal coast,Sagar Island,38,0.8157894736842105,0.4696969696969697,35
+Random Forest,Bay of Bengal coast,Visakhapatnam,0,,,0
+Random Forest,Cold desert (Himalaya),Leh,0,,,0
+Random Forest,Deccan plateau,Anantapur,6,0.5,0.3,7
+Random Forest,Deccan plateau,Chitradurga,0,,0.0,3
+Random Forest,Hot desert,Jaisalmer,9,0.5555555555555556,0.3333333333333333,10
+Random Forest,Southern wind corridor,Muppandal,0,,,0
+Random Forest,Southern wind corridor,Tuticorin,0,,,0
+Random Forest,Western Ghats,Satara (Chalkewadi),0,,,0

@@ -1,0 +1,9 @@
+feature,status
+wind_speed,kept
+log_wind_power_density,kept
+weibull_k,kept
+elevation_m,kept
+log_slope_deg,kept
+log_elevation_std_500m,dropped (|r| = 0.952 with log_slope_deg)
+air_density,dropped (|r| = 0.988 with elevation_m)
+weibull_a,dropped (|r| = 0.999 with wind_speed)

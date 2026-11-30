@@ -1,0 +1,29 @@
+{
+ "representation": "scaled",
+ "k": 5,
+ "silhouette": 0.33830928802490234,
+ "ari_scaled_vs_pca": 0.9926784820984323,
+ "tiers": {
+  "4": "Low",
+  "2": "Low",
+  "0": "Moderate",
+  "1": "High",
+  "3": "Very high"
+ },
+ "category_share_pct": {
+  "Very high": 1.05,
+  "High": 19.43,
+  "Moderate": 8.74,
+  "Low": 46.71,
+  "Excluded (constraint)": 24.04,
+  "No data": 0.03
+ },
+ "dbscan": {
+  "eps": 0.7507038381141216,
+  "min_samples": 10,
+  "clusters": 6,
+  "noise_pct": 1.154,
+  "ari_vs_kmeans": 0.021993896413379378
+ },
+ "candidate_areas": 256
+}

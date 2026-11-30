@@ -1,0 +1,9 @@
+,skew_before,skew_after_log1p,transformed
+air_density,-5.569413292734963,,False
+elevation_m,6.480277556580522,,False
+elevation_std_500m,2.688966952574525,1.2727536203432124,True
+slope_deg,2.2471193475469255,1.35094159946593,True
+weibull_a,0.1373570779127616,,False
+weibull_k,0.9793534756019009,,False
+wind_power_density,5.3429816843950535,-1.3521297165396198,True
+wind_speed,0.16918089739958223,,False
