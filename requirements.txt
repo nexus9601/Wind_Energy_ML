@@ -1,7 +1,0 @@
-joblib
-numpy
-pandas
-plotly
-scikit-learn
-streamlit
-pyarrow
